@@ -2,7 +2,10 @@
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:theme="@style/AppTheme"
-        android:label="PhoneOS"
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_phoneos"
+        android:roundIcon="@drawable/ic_phoneos"
+        android:supportsRtl="true"
         android:usesCleartextTraffic="false"
         android:allowBackup="false">
         <activity android:name=".MainActivity" android:exported="true">
